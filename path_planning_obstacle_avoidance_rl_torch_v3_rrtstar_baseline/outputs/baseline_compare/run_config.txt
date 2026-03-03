@@ -1,0 +1,5 @@
+Environment config
+{'world_size': 10.0, 'n_obstacles': 8, 'obstacle_radius_min': 0.35, 'obstacle_radius_max': 0.9, 'dynamic_obstacles': True, 'obstacle_speed_min': 0.04, 'obstacle_speed_max': 0.18, 'robot_radius': 0.2, 'max_linear_speed': 0.6, 'max_angular_speed': 1.6, 'dt': 0.1, 'lidar_rays': 16, 'lidar_max_range': 3.0, 'lidar_step': 0.08, 'moving_goal': True, 'goal_speed': 0.1, 'goal_motion': 'circle', 'goal_orbit_radius': 1.4, 'goal_margin': 0.8, 'goal_tolerance': 0.35, 'max_steps': 300}
+
+RRT* config
+{'max_iters': 700, 'step_size': 0.45, 'search_radius': 1.2, 'goal_sample_rate': 0.2, 'goal_tolerance': 0.35, 'clearance': 0.06}
