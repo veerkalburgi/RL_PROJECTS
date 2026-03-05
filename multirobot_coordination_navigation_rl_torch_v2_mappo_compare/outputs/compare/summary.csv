@@ -1,0 +1,3 @@
+algorithm,avg_reward,avg_length,all_reached_rate,mean_collisions
+mappo,58.454075259780915,141.48,0.76,0.0
+sac,63.48907338283064,149.82,0.76,0.0
