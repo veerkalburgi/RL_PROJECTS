@@ -1,0 +1,71 @@
+{
+  "description": "Two-stage high-success training for hierarchical PPO quadruped navigation",
+  "easy_stage": {
+    "seed": 42,
+    "device": "auto",
+    "total_steps": 220000,
+    "rollout_steps": 1024,
+    "eval_interval": 4000,
+    "eval_episodes": 12,
+    "high_level_interval": 8,
+
+    "world_size": 10.0,
+    "n_obstacles": 3,
+    "max_steps_per_episode": 280,
+    "goal_radius": 0.70,
+
+    "use_curriculum": true,
+    "curriculum_steps": 120000,
+    "min_obstacles": 0,
+    "start_goal_radius": 0.95,
+
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_eps": 0.2,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+
+    "manager_lr": 0.0003,
+    "worker_lr": 0.0003,
+    "manager_hidden_dim": 256,
+    "worker_hidden_dim": 256,
+    "manager_ent_coef": 0.002,
+    "worker_ent_coef": 0.005,
+    "update_epochs": 8,
+    "minibatch_size": 256
+  },
+  "hard_finetune_stage": {
+    "seed": 43,
+    "device": "auto",
+    "total_steps": 180000,
+    "rollout_steps": 1024,
+    "eval_interval": 4000,
+    "eval_episodes": 16,
+    "high_level_interval": 8,
+
+    "world_size": 12.0,
+    "n_obstacles": 8,
+    "max_steps_per_episode": 320,
+    "goal_radius": 0.45,
+
+    "use_curriculum": true,
+    "curriculum_steps": 140000,
+    "min_obstacles": 2,
+    "start_goal_radius": 0.65,
+
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_eps": 0.2,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+
+    "manager_lr": 0.0002,
+    "worker_lr": 0.0002,
+    "manager_hidden_dim": 256,
+    "worker_hidden_dim": 256,
+    "manager_ent_coef": 0.0015,
+    "worker_ent_coef": 0.003,
+    "update_epochs": 8,
+    "minibatch_size": 256
+  }
+}
